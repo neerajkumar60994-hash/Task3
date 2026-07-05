@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Weather check page with OpenWeatherMap search, live conditions, and localStorage support.">
+  <title>ApexPlanet | Weather</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a class="brand" href="index.html" aria-label="ApexPlanet home">
+        <span class="brand-mark">AP</span>
+        <span class="brand-copy">
+          <strong>ApexPlanet</strong>
+          <small>Weather</small>
+        </span>
+      </a>
+
+      <div class="nav-actions">
+        <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Toggle dark mode">
+          <span class="icon-button__icon" aria-hidden="true"></span>
+        </button>
+        <button class="icon-button menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">
+          <span class="menu-lines" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <div class="nav-panel" id="primary-navigation" data-nav-panel>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a class="active" href="weather.html">Weather</a>
+          <a href="todo.html">Todo</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero section-pad">
+      <div class="container">
+        <span class="eyebrow">Weather check</span>
+        <h1>Search any city and get live weather details.</h1>
+        <p class="lead">This page uses the OpenWeatherMap API, handles invalid cities and network errors, and remembers your last search in localStorage.</p>
+      </div>
+    </section>
+
+    <section class="section-pad section-surface">
+      <div class="container app-layout">
+        <div class="weather-shell reveal">
+          <form class="weather-form" data-weather-form novalidate>
+            <label class="input-group">
+              <span>City name</span>
+              <div class="input-row">
+                <input
+                  type="text"
+                  name="city"
+                  data-weather-input
+                  placeholder="Enter a city"
+                  autocomplete="address-level2"
+                  required>
+                <button class="btn btn-primary" type="submit" data-weather-submit>Search</button>
+              </div>
+            </label>
+            <p class="status" data-weather-status aria-live="polite"></p>
+          </form>
+
+          <div class="weather-result" data-weather-result aria-live="polite">
+            <p class="result-placeholder">Search for a city to see temperature, humidity, wind speed, icon, and description.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand brand--footer" href="index.html">
+          <span class="brand-mark">AP</span>
+          <span class="brand-copy">
+            <strong>ApexPlanet</strong>
+            <small>Weather</small>
+          </span>
+        </a>
+        <p>A responsive internship website with weather, todo, and async JavaScript demos.</p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="todo.html">Todo</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Built With</h3>
+        <ul class="footer-links">
+          <li>OpenWeatherMap</li>
+          <li>localStorage</li>
+          <li>Vanilla JS</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top">Top</button>
+  <script src="js/script.js" defer></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
