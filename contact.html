@@ -14,18 +14,32 @@
   <a class="skip-link" href="#main-content">Skip to content</a>
 
   <header class="site-header">
-    <div class="container header-inner">
+    <div class="container nav-shell">
       <a class="brand" href="index.html" aria-label="ApexPlanet home">
         <span class="brand-mark">AP</span>
-        <span class="brand-text">ApexPlanet</span>
+        <span class="brand-copy">
+          <strong>ApexPlanet</strong>
+          <small>Contact</small>
+        </span>
       </a>
 
-      <nav class="site-nav" aria-label="Primary">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="services.html">Services</a>
-        <a class="active" href="contact.html">Contact</a>
-      </nav>
+      <div class="nav-actions">
+        <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Toggle dark mode">
+          <span class="icon-button__icon" aria-hidden="true"></span>
+        </button>
+        <button class="icon-button menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">
+          <span class="menu-lines" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <div class="nav-panel" id="primary-navigation" data-nav-panel>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a class="active" href="contact.html">Contact</a>
+        </nav>
+      </div>
     </div>
   </header>
 
@@ -42,29 +56,35 @@
     <!-- Form and Contact Cards -->
     <section class="section-pad section-alt">
       <div class="container contact-grid">
-        <form class="contact-form card" action="#" method="post">
+        <form class="contact-form card" id="contact-form" novalidate>
           <h2>Send a message</h2>
+          <div class="form-status" id="form-status" aria-live="polite"></div>
 
-          <div class="form-grid">
-            <label>
-              <span>Name</span>
-              <input type="text" name="name" placeholder="Your full name" required>
-            </label>
-            <label>
-              <span>Email</span>
-              <input type="email" name="email" placeholder="you@example.com" required>
-            </label>
-            <label>
-              <span>Phone</span>
-              <input type="tel" name="phone" placeholder="Your contact number" required>
-            </label>
-            <label class="full-span">
-              <span>Message</span>
-              <textarea name="message" rows="6" placeholder="Tell us about your project" required></textarea>
-            </label>
-          </div>
+          <label>
+            <span>Name</span>
+            <input type="text" id="name" name="name" autocomplete="name" placeholder="Your full name" required>
+            <small class="field-error" data-error-for="name"></small>
+          </label>
 
-          <button class="btn btn-primary" type="submit">Submit Inquiry</button>
+          <label>
+            <span>Email</span>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+            <small class="field-error" data-error-for="email"></small>
+          </label>
+
+          <label>
+            <span>Phone</span>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="Your contact number" required>
+            <small class="field-error" data-error-for="phone"></small>
+          </label>
+
+          <label>
+            <span>Message</span>
+            <textarea id="message" name="message" rows="6" placeholder="Tell us about your project" required></textarea>
+            <small class="field-error" data-error-for="message"></small>
+          </label>
+
+          <button class="btn btn-primary btn-block" type="submit">Submit Inquiry</button>
         </form>
 
         <aside class="contact-info">
@@ -119,11 +139,14 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <a class="brand footer-brand" href="index.html">
+        <a class="brand brand--footer" href="index.html">
           <span class="brand-mark">AP</span>
-          <span class="brand-text">ApexPlanet</span>
+          <span class="brand-copy">
+            <strong>ApexPlanet</strong>
+            <small>Contact</small>
+          </span>
         </a>
-        <p>Professional internship website built with HTML5 and CSS3.</p>
+        <p>Professional internship website built with HTML, CSS, and vanilla JavaScript.</p>
       </div>
 
       <div>
@@ -132,6 +155,7 @@
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
 
@@ -144,11 +168,9 @@
         </ul>
       </div>
     </div>
-    <div class="container footer-bottom">
-      <p>&copy; 2026 ApexPlanet Web Development Internship Task-1. All rights reserved.</p>
-    </div>
   </footer>
 
-  <a class="back-to-top" href="#top" aria-label="Back to top">Top</a>
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top">Top</button>
+  <script src="js/script.js" defer></script>
 </body>
 </html>

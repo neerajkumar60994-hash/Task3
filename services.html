@@ -14,18 +14,32 @@
   <a class="skip-link" href="#main-content">Skip to content</a>
 
   <header class="site-header">
-    <div class="container header-inner">
+    <div class="container nav-shell">
       <a class="brand" href="index.html" aria-label="ApexPlanet home">
         <span class="brand-mark">AP</span>
-        <span class="brand-text">ApexPlanet</span>
+        <span class="brand-copy">
+          <strong>ApexPlanet</strong>
+          <small>Services</small>
+        </span>
       </a>
 
-      <nav class="site-nav" aria-label="Primary">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a class="active" href="services.html">Services</a>
-        <a href="contact.html">Contact</a>
-      </nav>
+      <div class="nav-actions">
+        <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Toggle dark mode">
+          <span class="icon-button__icon" aria-hidden="true"></span>
+        </button>
+        <button class="icon-button menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">
+          <span class="menu-lines" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <div class="nav-panel" id="primary-navigation" data-nav-panel>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a class="active" href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
     </div>
   </header>
 
@@ -196,11 +210,14 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <a class="brand footer-brand" href="index.html">
+        <a class="brand brand--footer" href="index.html">
           <span class="brand-mark">AP</span>
-          <span class="brand-text">ApexPlanet</span>
+          <span class="brand-copy">
+            <strong>ApexPlanet</strong>
+            <small>Services</small>
+          </span>
         </a>
-        <p>Professional internship website built with HTML5 and CSS3.</p>
+        <p>Professional internship website built with HTML, CSS, and vanilla JavaScript.</p>
       </div>
 
       <div>
@@ -208,6 +225,7 @@
         <ul class="footer-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
@@ -221,11 +239,9 @@
         </ul>
       </div>
     </div>
-    <div class="container footer-bottom">
-      <p>&copy; 2026 ApexPlanet Web Development Internship Task-1. All rights reserved.</p>
-    </div>
   </footer>
 
-  <a class="back-to-top" href="#top" aria-label="Back to top">Top</a>
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top">Top</button>
+  <script src="js/script.js" defer></script>
 </body>
 </html>

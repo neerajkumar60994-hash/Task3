@@ -3,143 +3,333 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="ApexPlanet Web Development Internship Task-1 - a professional responsive business website built with HTML5 and CSS3.">
-  <meta name="keywords" content="ApexPlanet, internship, web development, HTML5, CSS3, responsive website">
-  <meta name="author" content="ApexPlanet Intern">
+  <meta name="description" content="A responsive internship website built with HTML, CSS, and vanilla JavaScript.">
+  <meta name="author" content="Portfolio Project">
   <title>ApexPlanet | Home</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body id="top">
   <a class="skip-link" href="#main-content">Skip to content</a>
 
   <header class="site-header">
-    <div class="container header-inner">
+    <div class="container nav-shell">
       <a class="brand" href="index.html" aria-label="ApexPlanet home">
         <span class="brand-mark">AP</span>
-        <span class="brand-text">ApexPlanet</span>
+        <span class="brand-copy">
+          <strong>ApexPlanet</strong>
+          <small>Home</small>
+        </span>
       </a>
 
-      <nav class="site-nav" aria-label="Primary">
-        <a class="active" href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="services.html">Services</a>
-        <a href="contact.html">Contact</a>
-      </nav>
+      <div class="nav-actions">
+        <button class="icon-button theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Toggle dark mode">
+          <span class="icon-button__icon" aria-hidden="true"></span>
+        </button>
+        <button class="icon-button menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="primary-navigation" aria-label="Open menu">
+          <span class="menu-lines" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <div class="nav-panel" id="primary-navigation" data-nav-panel>
+        <nav class="site-nav" aria-label="Primary">
+          <a class="active" href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
     </div>
   </header>
 
   <main id="main-content">
-    <!-- Hero -->
-    <section class="hero section-pad">
+    <section id="home" class="hero section-pad">
       <div class="container hero-grid">
-        <div class="hero-copy">
-          <span class="eyebrow">ApexPlanet Internship Task-1</span>
-          <h1>Build a polished digital presence that feels ready for real clients.</h1>
-          <p>
-            ApexPlanet is a modern, responsive business website crafted with clean HTML5 and CSS3.
-            It showcases professional structure, thoughtful content, and an internship-ready presentation.
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Creative Front-End Developer</p>
+          <h1>I design responsive digital experiences that feel polished, fast, and memorable.</h1>
+          <p class="hero-text">
+            This portfolio blends clean UI, semantic structure, and interactive vanilla JavaScript features to show how modern front-end craft can stay lightweight and elegant.
           </p>
+
           <div class="hero-actions">
-            <a class="btn btn-primary" href="services.html">Explore Services</a>
-            <a class="btn btn-secondary" href="contact.html">Start a Project</a>
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-secondary" href="#contact">Let&apos;s Talk</a>
           </div>
-          <ul class="hero-highlights" aria-label="Key highlights">
-            <li>Responsive layout</li>
-            <li>Modern UI design</li>
-            <li>HTML5 + CSS3 only</li>
-          </ul>
+
+          <div class="hero-facts">
+            <article class="fact-card">
+              <span class="fact-card__value" data-count="12">0</span>
+              <span class="fact-card__label">Completed Builds</span>
+            </article>
+            <article class="fact-card">
+              <span class="fact-card__value" data-count="8">0</span>
+              <span class="fact-card__label">Core Tools</span>
+            </article>
+            <article class="fact-card">
+              <span class="fact-card__value" data-count="98" data-suffix="%">0</span>
+              <span class="fact-card__label">Client Happiness</span>
+            </article>
+          </div>
         </div>
 
-        <div class="hero-visual card">
-          <img src="images/gallery-growth.svg" alt="Stylized business growth illustration">
-          <div class="hero-stats">
-            <div>
-              <strong>04</strong>
-              <span>Pages</span>
-            </div>
-            <div>
-              <strong>100%</strong>
-              <span>Responsive</span>
-            </div>
-            <div>
-              <strong>0</strong>
-              <span>JavaScript</span>
+        <div class="hero-visual reveal">
+          <div class="portrait-card">
+            <img src="images/profile.svg" alt="Portrait illustration of a creative developer">
+            <div class="portrait-card__meta">
+              <span>Available for freelance work</span>
+              <strong>UI, Front-End, Motion</strong>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Features -->
-    <section id="features" class="section-pad section-alt">
+    <section id="about" class="section-pad section-surface">
+      <div class="container about-grid">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About</p>
+          <h2>Built to communicate clarity, personality, and professional intent.</h2>
+        </div>
+
+        <div class="about-content">
+          <article class="content-card reveal">
+            <h3>Who I am</h3>
+            <p>
+              I build thoughtful portfolio and business interfaces with a focus on structure, readability, accessibility, and small details that make the experience feel trustworthy.
+            </p>
+          </article>
+
+          <article class="content-card reveal">
+            <h3>How I work</h3>
+            <p>
+              I start with semantic HTML, layer in modular CSS, and add just enough JavaScript to improve usability without turning the project into a maintenance burden.
+            </p>
+          </article>
+
+          <article class="content-card content-card--accent reveal">
+            <h3>What matters most</h3>
+            <ul class="check-list">
+              <li>Responsive layouts that adapt naturally</li>
+              <li>Accessible controls and clear feedback</li>
+              <li>Reusable components and clean code</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section-pad">
       <div class="container">
-        <div class="section-heading">
-          <span class="eyebrow">Core strengths</span>
-          <h2>Features designed to present a credible professional brand.</h2>
+        <div class="section-heading reveal">
+          <p class="eyebrow">Skills & Stats</p>
+          <h2>Core strengths presented with measurable progress and animated counters.</h2>
         </div>
 
-        <div class="grid cards-3">
-          <article class="info-card card">
-            <h3>Responsive Framework</h3>
-            <p>Flexible grids and media queries keep the experience polished on mobile, tablet, and desktop.</p>
+        <div class="skills-layout">
+          <div class="stats-grid">
+            <article class="stat-card reveal">
+              <span class="stat-card__value" data-count="24">0</span>
+              <span class="stat-card__label">Responsive Sections</span>
+            </article>
+            <article class="stat-card reveal">
+              <span class="stat-card__value" data-count="18">0</span>
+              <span class="stat-card__label">UI Components</span>
+            </article>
+            <article class="stat-card reveal">
+              <span class="stat-card__value" data-count="6">0</span>
+              <span class="stat-card__label">Focus Areas</span>
+            </article>
+            <article class="stat-card reveal">
+              <span class="stat-card__value" data-count="4">0</span>
+              <span class="stat-card__label">Project Types</span>
+            </article>
+          </div>
+
+          <div class="skill-panel reveal">
+            <h3>Skill Breakdown</h3>
+            <div class="skill-list">
+              <div class="skill">
+                <div class="skill__header"><span>HTML & Semantic Structure</span><strong>95%</strong></div>
+                <div class="skill__bar"><span style="--value:95%"></span></div>
+              </div>
+              <div class="skill">
+                <div class="skill__header"><span>CSS Architecture & Motion</span><strong>92%</strong></div>
+                <div class="skill__bar"><span style="--value:92%"></span></div>
+              </div>
+              <div class="skill">
+                <div class="skill__header"><span>JavaScript Interactions</span><strong>88%</strong></div>
+                <div class="skill__bar"><span style="--value:88%"></span></div>
+              </div>
+              <div class="skill">
+                <div class="skill__header"><span>Responsive Design</span><strong>97%</strong></div>
+                <div class="skill__bar"><span style="--value:97%"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section-pad section-surface">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Projects</p>
+          <h2>Featured work, a rotating showcase, and quick details in a modal.</h2>
+        </div>
+
+        <div class="carousel reveal" data-carousel>
+          <div class="carousel__viewport">
+            <div class="carousel__track" data-carousel-track>
+              <figure class="carousel__slide is-active">
+                <img src="images/gallery-growth.svg" alt="Dashboard concept for growth analytics">
+                <figcaption>
+                  <span>Growth dashboard</span>
+                  <strong>Data-led landing page with clear metrics and call-to-action focus.</strong>
+                </figcaption>
+              </figure>
+              <figure class="carousel__slide">
+                <img src="images/gallery-brand.svg" alt="Brand storytelling concept">
+                <figcaption>
+                  <span>Brand story</span>
+                  <strong>Editorial layout with strong typography and layered visual hierarchy.</strong>
+                </figcaption>
+              </figure>
+              <figure class="carousel__slide">
+                <img src="images/gallery-team.svg" alt="Team collaboration concept">
+                <figcaption>
+                  <span>Team showcase</span>
+                  <strong>People-first portfolio section designed to build trust quickly.</strong>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="carousel__controls">
+            <button class="carousel-btn" type="button" data-carousel-prev aria-label="Previous slide">Prev</button>
+            <div class="carousel__dots" data-carousel-dots aria-label="Carousel slide controls"></div>
+            <button class="carousel-btn" type="button" data-carousel-next aria-label="Next slide">Next</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <img src="images/gallery-growth.svg" alt="Analytics project preview">
+            <div class="project-card__body">
+              <h3>Growth Dashboard</h3>
+              <p>A responsive dashboard concept that focuses on metrics, momentum, and a crisp content layout.</p>
+              <button class="text-button" type="button" data-project="growth">View details</button>
+            </div>
           </article>
-          <article class="info-card card">
-            <h3>Conversion Focused</h3>
-            <p>Clear calls to action, readable typography, and intuitive navigation guide visitors naturally.</p>
+
+          <article class="project-card reveal">
+            <img src="images/gallery-brand.svg" alt="Brand storytelling project preview">
+            <div class="project-card__body">
+              <h3>Brand Story</h3>
+              <p>An editorial portfolio concept with premium spacing, strong type, and polished callouts.</p>
+              <button class="text-button" type="button" data-project="brand">View details</button>
+            </div>
           </article>
-          <article class="info-card card">
-            <h3>Professional Structure</h3>
-            <p>Semantic HTML, organized sections, and consistent styling make the project submission-ready.</p>
+
+          <article class="project-card reveal">
+            <img src="images/gallery-team.svg" alt="Team portfolio project preview">
+            <div class="project-card__body">
+              <h3>Team Showcase</h3>
+              <p>A warm and collaborative layout that highlights services, trust, and client-facing clarity.</p>
+              <button class="text-button" type="button" data-project="team">View details</button>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Services Preview -->
-    <section class="section-pad">
-      <div class="container split-layout">
-        <div>
-          <div class="section-heading left">
-            <span class="eyebrow">Services preview</span>
-            <h2>Everything a strong internship portfolio website should include.</h2>
-          </div>
-          <p class="lead">
-            The site demonstrates how to present services, about information, a contact pathway, and supporting trust signals in one cohesive business-style layout.
+    <section id="contact" class="section-pad">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Let&apos;s build something sharp, responsive, and easy to maintain.</h2>
+          <p>
+            Use the form for inquiries, collaborations, or internship feedback. The fields validate in real time so visitors always know what needs attention.
           </p>
+
+          <div class="contact-cards">
+            <article class="contact-mini-card">
+              <span>Email</span>
+              <strong>hello@apexplanet.com</strong>
+            </article>
+            <article class="contact-mini-card">
+              <span>Location</span>
+              <strong>Remote, India</strong>
+            </article>
+            <article class="contact-mini-card">
+              <span>Focus</span>
+              <strong>Portfolio, Landing Pages, UI</strong>
+            </article>
+          </div>
         </div>
 
-        <div class="mini-list card">
-          <div class="mini-item"><span>01</span><p>Brand discovery and strategy</p></div>
-          <div class="mini-item"><span>02</span><p>Clean responsive page design</p></div>
-          <div class="mini-item"><span>03</span><p>Content and CTA placement</p></div>
-          <div class="mini-item"><span>04</span><p>Deployment-ready file structure</p></div>
-        </div>
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="form-status" id="form-status" aria-live="polite"></div>
+          <label>
+            <span>Name</span>
+            <input type="text" id="name" name="name" autocomplete="name" placeholder="Your full name" required>
+            <small class="field-error" data-error-for="name"></small>
+          </label>
+
+          <label>
+            <span>Email</span>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+            <small class="field-error" data-error-for="email"></small>
+          </label>
+
+          <label>
+            <span>Phone</span>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+91 98765 43210" required>
+            <small class="field-error" data-error-for="phone"></small>
+          </label>
+
+          <label>
+            <span>Message</span>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project" required></textarea>
+            <small class="field-error" data-error-for="message"></small>
+          </label>
+
+          <button class="btn btn-primary btn-block" type="submit">Send Message</button>
+        </form>
       </div>
-    </section>
 
-    <!-- Testimonials -->
-    <section class="section-pad section-alt">
-      <div class="container">
-        <div class="section-heading">
-          <span class="eyebrow">Testimonials</span>
-          <h2>What a polished internship task can communicate.</h2>
-        </div>
+      <div class="container contact-map-grid">
+        <article class="contact-map reveal">
+          <div class="section-heading section-heading--compact">
+            <p class="eyebrow">Location</p>
+            <h2>Find the studio and see the area before you reach out.</h2>
+          </div>
+          <iframe
+            title="Google Maps location"
+            src="https://www.google.com/maps?q=Bengaluru%20Karnataka&output=embed"
+            loading="lazy"></iframe>
+        </article>
 
-        <div class="grid cards-3">
-          <article class="testimonial card">
-            <p>"The layout feels like a real company website. The sections are clear, modern, and easy to navigate."</p>
-            <strong>Mentor Review</strong>
+        <div class="contact-support">
+          <article class="contact-mini-card reveal">
+            <span>Response Time</span>
+            <strong>We reply to internship and project queries within one business day.</strong>
           </article>
-          <article class="testimonial card">
-            <p>"A great example of using semantic HTML and CSS grid to create something professional without JavaScript."</p>
-            <strong>Project Reviewer</strong>
+
+          <article class="contact-mini-card reveal">
+            <span>Support Channels</span>
+            <strong>Project inquiries, submission assistance, and portfolio feedback.</strong>
           </article>
-          <article class="testimonial card">
-            <p>"The design is clean, responsive, and strong enough to showcase both technical skills and presentation skills."</p>
-            <strong>Internship Panel</strong>
+
+          <article class="contact-mini-card reveal">
+            <span>Office Hours</span>
+            <table class="hours-table">
+              <tr><td>Monday - Friday</td><td>9:00 AM - 6:00 PM</td></tr>
+              <tr><td>Saturday</td><td>10:00 AM - 2:00 PM</td></tr>
+              <tr><td>Sunday</td><td>Closed</td></tr>
+            </table>
           </article>
         </div>
       </div>
@@ -149,16 +339,20 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <a class="brand footer-brand" href="index.html">
+        <a class="brand brand--footer" href="index.html">
           <span class="brand-mark">AP</span>
-          <span class="brand-text">ApexPlanet</span>
+          <span class="brand-copy">
+            <strong>ApexPlanet</strong>
+            <small>Home</small>
+          </span>
         </a>
-        <p>Professional internship website built with HTML5 and CSS3.</p>
+        <p>A responsive internship website built with HTML, CSS, and vanilla JavaScript.</p>
       </div>
 
       <div>
         <h3>Quick Links</h3>
         <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="services.html">Services</a></li>
           <li><a href="contact.html">Contact</a></li>
@@ -174,11 +368,55 @@
         </ul>
       </div>
     </div>
-    <div class="container footer-bottom">
-      <p>&copy; 2026 ApexPlanet Web Development Internship Task-1. All rights reserved.</p>
-    </div>
   </footer>
 
-  <a class="back-to-top" href="#top" aria-label="Back to top">Top</a>
+  <button class="back-to-top" type="button" data-back-to-top aria-label="Back to top">Top</button>
+
+  <div class="modal" data-modal hidden aria-hidden="true">
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="project-title">
+      <button class="modal__close" type="button" data-modal-close aria-label="Close project details">×</button>
+      <img src="" alt="" data-modal-image>
+      <p class="eyebrow" data-modal-category>Project</p>
+      <h3 id="project-title" data-modal-title></h3>
+      <p data-modal-description></p>
+      <ul class="modal__list" data-modal-points></ul>
+    </div>
+  </div>
+
+  <template id="project-data">
+    <article data-project-key="growth">
+      <h3>Growth Dashboard</h3>
+      <p>Designed to present performance data in a clean, client-friendly format with clear emphasis on outcomes and next steps.</p>
+      <ul>
+        <li>Focus on KPIs and conversion messaging</li>
+        <li>Strong visual hierarchy for quick scanning</li>
+        <li>Built for desktop and mobile presentation</li>
+      </ul>
+      <img src="images/gallery-growth.svg" alt="Growth dashboard preview">
+    </article>
+    <article data-project-key="brand">
+      <h3>Brand Story</h3>
+      <p>Built to frame a premium narrative using editorial spacing, expressive type, and carefully balanced card layouts.</p>
+      <ul>
+        <li>Story-driven content sections</li>
+        <li>Elegant spacing and composition</li>
+        <li>Great fit for personal brands</li>
+      </ul>
+      <img src="images/gallery-brand.svg" alt="Brand story preview">
+    </article>
+    <article data-project-key="team">
+      <h3>Team Showcase</h3>
+      <p>Highlights collaboration, trust signals, and human-centered presentation for service-based portfolio work.</p>
+      <ul>
+        <li>People-first visuals</li>
+        <li>Designed for service positioning</li>
+        <li>Pairs well with testimonials and metrics</li>
+      </ul>
+      <img src="images/gallery-team.svg" alt="Team showcase preview">
+    </article>
+  </template>
+
+  <script src="js/script.js" defer></script>
 </body>
 </html>
